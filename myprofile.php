@@ -1,3 +1,4 @@
+// good profile nawasap sud ti lakkkkkkkkk
 <!DOCTYPE html>
 <html lang="th">
 <head>
@@ -60,7 +61,7 @@
         <div class="max-w-3xl mx-auto">
             <div class="text-center mb-16">
                 <h2 class="text-3xl font-bold mb-2">ประวัติส่วนตัว</h2>
-                <div class="w-16 h-1 bg-blue-500 mx-auto rounded-full"></div>
+cd 69319010013-profile/                <div class="w-16 h-1 bg-blue-500 mx-auto rounded-full"></div>
             </div>
             
             <div class="space-y-8">
